@@ -2,7 +2,7 @@
 https://github.com/EvanGalea2/Earthquake-Damage-Predictor/tree/main
 This project uses a variety of Machine Learning models to predict damage to buildings given data about their structure, condition, and location.
 
-
+presentation link: https://docs.google.com/presentation/d/1aohj470EfBaGwxsSK8-UE0tPfy1haOQA91FLJPpYR1c/edit?usp=sharing
 
 ## Reccommended viewing:
 
